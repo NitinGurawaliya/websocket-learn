@@ -21,6 +21,8 @@ app.get("/",(req:Request, res:Response)=>{
         res.sendFile(join(__dirname,'index.html'))
 })
 
+// more things
+
 
 io.on("connection",(socket)=>{
     socket.on("chat message",(msg)=>{
